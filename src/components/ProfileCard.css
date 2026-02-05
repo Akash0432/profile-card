@@ -1,0 +1,141 @@
+.card {
+    width: 380px; /* Increased width for extra space */
+    background-color: #f4f3ee;
+    border-radius: 18px;
+    padding: 32px; /* Increased padding */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .avatar {
+    width: 80px; /* Larger avatar */
+    height: 80px;
+    border-radius: 50%;
+  }
+  
+  /* NAME + ROLE */
+  .info h2 {
+    font-size: 20px; /* Larger font for name */
+    color: #222;
+  }
+  
+  .role {
+    font-size: 15px; /* Adjusted size for better balance */
+    color: #666;
+  }
+  
+  /* STATUS */
+  .status {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .status .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+  
+  /* ONLINE */
+  .status.online {
+    background-color: #e6f6ec;
+    color: #1e7f43;
+  }
+  
+  .status.online .dot {
+    background-color: #1e7f43;
+  }
+  
+  /* OFFLINE */
+  .status.offline {
+    background-color: #fdecec;
+    color: #b3261e;
+  }
+  
+  .status.offline .dot {
+    background-color: #b3261e;
+  }
+  
+  /* BIO */
+  .bio {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 12px;
+  }
+  
+  /* LOCATION */
+  .location {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 18px;
+  }
+  
+  /* SECTION TITLE */
+  .section-title {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+  }
+  
+  /* SKILLS */
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .skills span {
+    padding: 6px 12px;
+    background-color: #ddd;
+    border-radius: 16px;
+    font-size: 12px;
+  }
+  
+  .skills .active {
+    background-color: #4aa3a1;
+    color: white;
+  }
+  
+  /* STATS (Projects, Tasks) */
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .stats .projects,
+  .stats .tasks {
+    text-align: center;
+  }
+  
+  .stats h5 {
+    font-size: 14px;
+    color: #333;
+  }
+  
+  .stats p {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  /* CONTACT (Email, Phone) */
+  .contact p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+  }
+  
